@@ -1,0 +1,334 @@
+{
+ "queue": [
+  {
+   "title": "Rajai Ka Trap",
+   "share": "Send this to that friend who never wakes up before noon",
+   "scene": "ghar",
+   "lines": [
+    {
+     "who": "bittu",
+     "say": "चाय, आज सुबह 5 बजे उठ के इतिहास रचने वाला था मैं।",
+     "cap": "Chai, aaj subah 5 baje uth ke itihaas rachne wala tha main."
+    },
+    {
+     "who": "chai",
+     "say": "फिर क्या हुआ? रजाई ने पैर पकड़ लिए?",
+     "cap": "Phir kya hua? Rajai ne pair pakad liye?"
+    },
+    {
+     "who": "bittu",
+     "say": "नहीं यार, रजाई ने फुसफुसाया—'इतिहास कल भी रचा जा सकता है, अभी सो जा।' ",
+     "cap": "Nahi yaar, rajai ne phusphusaaya—'itihaas kal bhi racha ja sakta hai, abhi so ja.'"
+    },
+    {
+     "who": "chai",
+     "say": "भाई, तू 5 बजे उठा नहीं था, बस करवट बदल के सपना रिन्यू किया था।",
+     "cap": "Bhai, tu 5 baje utha nahi tha, bas karwat badal ke sapna renew kiya tha."
+    },
+    {
+     "who": "bittu",
+     "say": "पर मेरा अलार्म तो बज रहा था लगातार!",
+     "cap": "Par mera alarm toh baj raha tha lagataar!"
+    },
+    {
+     "who": "chai",
+     "say": "हां, और तूने उसे स्नूज़ नहीं, सीधा मर्डर कर दिया।",
+     "cap": "Haan, aur tune use snooze nahi, seedha murder kar diya."
+    },
+    {
+     "who": "bittu",
+     "say": "चल बस 10 मिनट और सो लेता हूँ।",
+     "cap": "Chal bas 10 minute aur so leta hoon."
+    },
+    {
+     "who": "chai",
+     "say": "10 मिनट भूल जा, तेरा अगला अलार्म अब सीधे लंच टाइम पर बजेगा!",
+     "cap": "10 minute bhool ja, tera agla alarm ab seedhe lunch time par bajega!"
+    }
+   ]
+  },
+  {
+   "title": "Monday Motivation Ka Drama",
+   "share": "Send this to your work bestie who hates Mondays",
+   "scene": "office",
+   "lines": [
+    {
+     "who": "bittu",
+     "say": "आज मंडे है, आज मैं पूरा पेंडिंग काम दो घंटे में निपटा दूँगा!",
+     "cap": "Aaj Monday hai, aaj main poora pending kaam do ghante mein nipta doonga!"
+    },
+    {
+     "who": "chai",
+     "say": "वाह! और बाकी के छह घंटे क्या करेगा?",
+     "cap": "Waah! Aur baaki ke chhe ghante kya karega?"
+    },
+    {
+     "who": "bittu",
+     "say": "लैपटॉप स्क्रीन घूर के थके होने की ऑस्कर-लेवल एक्टिंग!",
+     "cap": "Laptop screen ghoor ke thake hone ki Oscar-level acting!"
+    },
+    {
+     "who": "chai",
+     "say": "ताकि बॉस को लगे कि कंपनी की रीढ़ की हड्डी तू ही है?",
+     "cap": "Taaki boss ko lage ki company ki reedh ki haddi tu hi hai?"
+    },
+    {
+     "who": "bittu",
+     "say": "बिल्कुल! कॉर्पोरेट में काम से ज्यादा काम का ड्रामा बिकता है।",
+     "cap": "Bilkul! Corporate mein kaam se zyada kaam ka drama bikta hai."
+    },
+    {
+     "who": "chai",
+     "say": "पर भाई, तूने अभी तक लॉगिन पासवर्ड ही तीन बार गलत डाला है।",
+     "cap": "Par bhai, tune abhi tak login password hi teen baar galat daala hai."
+    },
+    {
+     "who": "bittu",
+     "say": "अरे वो तो उंगलियों का वार्म-अप चल रहा था!",
+     "cap": "Are wo toh ungliyon ka warm-up chal raha tha!"
+    },
+    {
+     "who": "chai",
+     "say": "वार्म-अप छोड़, पीछे देख... आईटी वाले सिस्टम लॉक का नोटिस लेके खड़े हैं।",
+     "cap": "Warm-up chhod, peeche dekh... IT wale system lock ka notice leke khade hain."
+    }
+   ]
+  },
+  {
+   "title": "College Proxy Scam",
+   "share": "Send this to that dost who always asks for proxy",
+   "scene": "class",
+   "lines": [
+    {
+     "who": "bittu",
+     "say": "कॉलेज में आज मेरी प्रॉक्सी लगनी पक्की है, एकदम फुलप्रूफ प्लान है।",
+     "cap": "College mein aaj meri proxy lagni pakki hai, ekdam foolproof plan hai."
+    },
+    {
+     "who": "chai",
+     "say": "अच्छा? कौन सा मासूम दोस्त बलि का बकरा बन रहा है?",
+     "cap": "Achha? Kaun sa maasoom dost bali ka bakra ban raha hai?"
+    },
+    {
+     "who": "bittu",
+     "say": "राहुल को बीस रुपये वाली समोसा पार्टी दी है कैंटीन में!",
+     "cap": "Rahul ko bees rupaye wali samosa party di hai canteen mein!"
+    },
+    {
+     "who": "chai",
+     "say": "और अगर प्रोफेसर ने रोल नंबर बोलते ही मुंह देख लिया तो?",
+     "cap": "Aur agar professor ne roll number bolte hi munh dekh liya toh?"
+    },
+    {
+     "who": "bittu",
+     "say": "मैंने उसे बोला है रुमाल मुंह पे रख के खांसते हुए 'प्रेजेंट सर' बोलना!",
+     "cap": "Maine use bola hai rumaal munh pe rakh ke khaansate hue 'Present Sir' bolna!"
+    },
+    {
+     "who": "chai",
+     "say": "बेटा, प्रोफेसर ने आज अटेंडेंस बायोमेट्रिक मशीन से ली है।",
+     "cap": "Beta, professor ne aaj attendance biometric machine se li hai."
+    },
+    {
+     "who": "bittu",
+     "say": "क्या? तो फिर राहुल ने मशीन में क्या लगाया?",
+     "cap": "Kya? Toh phir Rahul ne machine mein kya lagaya?"
+    },
+    {
+     "who": "chai",
+     "say": "अपना अंगूठा दो बार... और तू पूरे सेमेस्टर के लिए डिबार!",
+     "cap": "Apna angootha do baar... aur tu poore semester ke liye debar!"
+    }
+   ]
+  },
+  {
+   "title": "Salary Gayab Mystery",
+   "share": "Send this to that broke friend on the 10th of the month",
+   "scene": "ghar",
+   "lines": [
+    {
+     "who": "bittu",
+     "say": "चाय, मुझे पूरा यकीन है कि मेरे बैंक अकाउंट में कोई बरमूडा ट्रायंगल है।",
+     "cap": "Chai, mujhe poora yakeen hai ki mere bank account mein koi Bermuda Triangle hai."
+    },
+    {
+     "who": "chai",
+     "say": "क्यों भाई? सैलरी को आए अभी एक हफ्ता ही तो हुआ है?",
+     "cap": "Kyun bhai? Salary ko aaye abhi ek hafta hi toh hua hai?"
+    },
+    {
+     "who": "bittu",
+     "say": "वही तो! सैलरी आई थी दस दिन पहले, अब अकाउंट में सिर्फ बयालीस रुपये बचे हैं!",
+     "cap": "Wahi toh! Salary aayi thi das din pehle, ab account mein sirf byaalis rupaye bache hain!"
+    },
+    {
+     "who": "chai",
+     "say": "वो जो रात के 2 बजे ऑनलाइन सेल में 'भारी डिस्काउंट' देख के तू बावरा हुआ था?",
+     "cap": "Wo jo raat ke 2 baje online sale mein 'bhaari discount' dekh ke tu baawra hua tha?"
+    },
+    {
+     "who": "bittu",
+     "say": "अरे 70% ऑफ पे लेदर जैकेट मिल रही थी, छोड़ देता क्या?",
+     "cap": "Are 70% off pe leather jacket mil rahi thi, chhod deta kya?"
+    },
+    {
+     "who": "chai",
+     "say": "तेरे कमरे में पंखा नहीं चलता, ये जैकेट पहन के क्या लू के थपेड़े खाएगा?",
+     "cap": "Tere kamre mein pankha nahi chalta, ye jacket pehan ke kya loo ke thapede khaayega?"
+    },
+    {
+     "who": "bittu",
+     "say": "वो सब छोड़, डील मिस नहीं होनी चाहिए थी!",
+     "cap": "Wo sab chhod, deal miss nahi honi chahiye thi!"
+    },
+    {
+     "who": "chai",
+     "say": "चल अब उसी जैकेट की जेबें टटोल, शायद मैगी के दस रुपये निकल आएं।",
+     "cap": "Chal ab usi jacket ki jebein tatol, shaayad Maggi ke das rupaye nikal aayein."
+    }
+   ]
+  },
+  {
+   "title": "Screen Time Ka Siyapa",
+   "share": "Send this to that friend who is online 24/7",
+   "scene": "ghar",
+   "lines": [
+    {
+     "who": "bittu",
+     "say": "यार चाय, मेरी आंखें बहुत जल रही हैं, लग रहा है नजर कमजोर हो गई।",
+     "cap": "Yaar chai, meri aankhein bahut jal rahi hain, lag raha hai nazar kamzor ho gayi."
+    },
+    {
+     "who": "chai",
+     "say": "स्क्रीन टाइम चेक कर जरा आज का?",
+     "cap": "Screen time check kar zara aaj ka?"
+    },
+    {
+     "who": "bittu",
+     "say": "सिर्फ नौ घंटे... जिसमें आठ घंटे मैंने रील्स स्क्रॉल की हैं।",
+     "cap": "Sirf nau ghante... jismein aath ghante maine reels scroll ki hain."
+    },
+    {
+     "who": "chai",
+     "say": "नौ घंटे में इंसान नया हुनर सीख ले, तूने क्या सीखा?",
+     "cap": "Nau ghante mein insaan naya hunar seekh le, tune kya seekha?"
+    },
+    {
+     "who": "bittu",
+     "say": "मैंने सीखा कि बिल्ली को दो पैरों पे डांस कैसे कराया जाता है!",
+     "cap": "Maine seekha ki billi ko do pairon pe dance kaise karaya jaata hai!"
+    },
+    {
+     "who": "chai",
+     "say": "बहुत क्रांतिकारी ज्ञान! और जो कल असाइनमेंट सबमिट करना था?",
+     "cap": "Bahut kraantikaari gyaan! Aur jo kal assignment submit karna tha?"
+    },
+    {
+     "who": "bittu",
+     "say": "वो फोन की बैटरी 2% थी, इसलिए प्रेरणा नहीं मिल पाई।",
+     "cap": "Wo phone ki battery 2% thi, isliye prerna nahi mil paayi."
+    },
+    {
+     "who": "chai",
+     "say": "चार्जर हाथ में था तेरे निकम्मे, बस तेरे इरादे 0% पे डिस्चार्ज थे!",
+     "cap": "Charger haath mein tha tere nikamme, bas tere iraade 0% pe discharge the!"
+    }
+   ]
+  },
+  {
+   "title": "Office Secret Santa Kalesh",
+   "share": "Send this to your colleague who always gifts cheap mugs",
+   "scene": "office",
+   "lines": [
+    {
+     "who": "bittu",
+     "say": "ऑफिस में सीक्रेट सांता खेल के मेरी तो पूरी किस्मत ही लुट गई!",
+     "cap": "Office mein Secret Santa khel ke meri toh poori kismat hi lut gayi!"
+    },
+    {
+     "who": "chai",
+     "say": "तुझे क्या मिला? कोई टूटा हुआ मग?",
+     "cap": "Tujhe kya mila? Koi toota hua mug?"
+    },
+    {
+     "who": "bittu",
+     "say": "काश मग मिलता! मुझे तीस रुपये वाली डायरी मिली है, वो भी पिछले साल के कैलेंडर वाली!",
+     "cap": "Kaash mug milta! Mujhe tees rupaye wali diary mili hai, wo bhi pichhle saal ke calendar wali!"
+    },
+    {
+     "who": "chai",
+     "say": "और तूने अपने पार्टनर को क्या दिया था दिलदार बन के?",
+     "cap": "Aur tune apne partner ko kya diya tha dildaar ban ke?"
+    },
+    {
+     "who": "bittu",
+     "say": "मैंने पूरे आठ सौ रुपये खर्च करके ब्रांडेड हेडफोन गिफ्ट किए थे!",
+     "cap": "Maine poore aath sau rupaye kharch karke branded headphone gift kiye the!"
+    },
+    {
+     "who": "chai",
+     "say": "कॉर्पोरेट में दिल लगाने वालों का यही हश्र होता है बेटा।",
+     "cap": "Corporate mein dil lagaane waalon ka yahi hashr hota hai beta."
+    },
+    {
+     "who": "bittu",
+     "say": "मैं उस सांता को ढूंढ के रहूँगा जिसने मुझे ये कबाड़ थमाया है!",
+     "cap": "Main us Santa ko dhoondh ke rahoonga jisne mujhe ye kabaad thamaaya hai!"
+    },
+    {
+     "who": "chai",
+     "say": "ज्यादा सीआईडी मत बन, वो डायरी तेरे टीम लीडर ने ही दी है, आगे अप्रैजल भी है तेरा!",
+     "cap": "Zyada CID mat ban, wo diary tere team leader ne hi di hai, aage appraisal bhi hai tera!"
+    }
+   ]
+  },
+  {
+   "title": "Winter Goa Trip Ka Sapna",
+   "share": "Send this to that friend who cancels every Goa trip",
+   "scene": "ghar",
+   "lines": [
+    {
+     "who": "bittu",
+     "say": "इस बार न्यू ईयर पर हम सारे लौंडे गोवा जा रहे हैं, टिकट्स बुक हो रही हैं!",
+     "cap": "Is baar New Year par hum saare launde Goa ja rahe hain, tickets book ho rahi hain!"
+    },
+    {
+     "who": "chai",
+     "say": "वही वाला गोवा जो तुम्हारे व्हाट्सएप ग्रुप में 2018 से पेंडिंग है?",
+     "cap": "Wahi wala Goa jo tumhaare WhatsApp group mein 2018 se pending hai?"
+    },
+    {
+     "who": "bittu",
+     "say": "नहीं, इस बार पूरा रोडमैप तैयार है, बजट भी फाइनल हो चुका है!",
+     "cap": "Nahi, is baar poora roadmap taiyaar hai, budget bhi final ho chuka hai!"
+    },
+    {
+     "who": "chai",
+     "say": "अच्छा? कितने का बजट बनाया है तुम महारथियों ने?",
+     "cap": "Achha? Kitne ka budget banaya hai tum mahaarathiyon ne?"
+    },
+    {
+     "who": "bittu",
+     "say": "बारह सौ रुपये प्रति व्यक्ति... जिसमें खाना, रहना और स्कूटी रेंट सब शामिल है!",
+     "cap": "Baarah sau rupaye prati vyakti... jismein khaana, rehna aur scooty rent sab shaamil hai!"
+    },
+    {
+     "who": "chai",
+     "say": "1200 में गोवा नहीं, हाईवे वाले ढाबे के बाहर खाट मिलेगी तीन दिन के लिए!",
+     "cap": "1200 mein Goa nahi, highway wale dhabe ke baahar khaat milegi teen din ke liye!"
+    },
+    {
+     "who": "bittu",
+     "say": "अरे तो क्या हुआ, दोस्तों के साथ तो ढाबा भी बागा बीच लगता है!",
+     "cap": "Are toh kya hua, doston ke saath toh dhaba bhi Baga beach lagta hai!"
+    },
+    {
+     "who": "chai",
+     "say": "वाइब छोड़ भाई, ग्रुप चेक कर... तीन दोस्तों ने अभी 'मम्मी नहीं मान रही' बोल के एग्जिट मार दिया!",
+     "cap": "Vibe chhod bhai, group check kar... teen doston ne abhi 'mummy nahi maan rahi' bol ke exit maar diya!"
+    }
+   ]
+  }
+ ],
+ "history": []
+}

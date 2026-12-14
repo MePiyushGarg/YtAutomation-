@@ -1,11 +1,11 @@
-import os, re, json, math, time, wave, base64, random, asyncio, textwrap, subprocess
+import os, re, glob, json, time, wave, base64, random, asyncio, textwrap, subprocess
 import datetime as dt
 from functools import lru_cache
 import numpy as np
 import requests
 from PIL import Image, ImageDraw, ImageFont, ImageChops
 
-# ---------- CHANNEL THEME (keep the same so viewers recognise you) ----------
+# ---------- CHANNEL THEME (same characters and colours every video) ----------
 CHANNEL = "BITTU aur CHAI"
 BG, INK, CORAL, CREAM = "#FFC933", "#2D1B69", "#FF5A5F", "#FFF8E7"
 W, H, FPS, SR = 720, 1280, 24, 24000
@@ -23,7 +23,7 @@ paisa, phone, weather or festivals near today). Each: 25-40 seconds, 6-9 short l
 line 1, surprise punchline last. Original jokes only. Clean. No real people, brands, politics,
 religion or caste. Return a JSON array of objects:
 {"title": "Roman Hinglish, under 60 chars", "share": "Roman Hinglish line naming which friend to send this to",
-"scene": "ghar|office|class", "lines": [{"who": "bittu|chai", "say": "the line in Devanagari script",
+"scene": "ghar|office|class", "lines": [{"who": "bittu|chai", "mood": "talk|laugh|shock|angry|sad|smug", "say": "the line in Devanagari script",
 "cap": "the same line in Roman Hinglish, no emoji"}]}"""
 
 EDITOR = """You are a strict comedy editor. Score each episode for funny, relatable and shareable.
@@ -129,7 +129,7 @@ def soundtrack(ep):
         track.append(tone(500, 900, .08, .1))
         start = now()
         track.append(clip)
-        segs.append((start, now(), l["who"], l["cap"], last))
+        segs.append((start, now(), l["who"], l["cap"], last, l.get("mood", "talk")))
         track.append(silence(.1))
     boom = now()
     track += [tone(160, 40, .7, .8), silence(1.8)]
@@ -145,50 +145,25 @@ def write(d, text, y, size, fill=CREAM):
         d.text((W / 2, y), line, font=font(size), fill=fill, anchor="mm", stroke_width=5, stroke_fill=INK)
         y += size * 1.3
 
-def face(d, x, y, mouth, blink):
-    for ex in (x - 40, x + 40):
-        if blink:
-            d.line((ex - 18, y, ex + 18, y), fill=INK, width=7)
-        else:
-            d.ellipse((ex - 22, y - 26, ex + 22, y + 26), fill="white", outline=INK, width=5)
-            d.ellipse((ex - 9, y - 7, ex + 9, y + 11), fill=INK)
-    d.ellipse((x - 30, y + 46, x + 30, y + 54 + int(mouth * 38)), fill=INK)
+def pick_clip(who, mood):
+    """Your anime clips: clips/bittu_talk.mp4, clips/chai_laugh2.mp4 and so on."""
+    found = glob.glob(f"clips/{who}_{mood}*.mp4") or glob.glob(f"clips/{who}_talk*.mp4")
+    if not found:
+        raise SystemExit(f"Add clips/{who}_talk.mp4 first")
+    return random.choice(found)
 
-def bittu(d, x, y, mouth, blink, t):
-    d.rounded_rectangle((x - 95, y - 190, x + 95, y + 20), 50, fill=CORAL, outline=INK, width=7)
-    d.ellipse((x - 110, y - 390, x + 110, y - 170), fill="#E8A87C", outline=INK, width=7)
-    d.chord((x - 110, y - 395, x + 110, y - 275), 180, 360, fill=INK)
-    d.polygon([(x - 10, y - 385), (x + 55, y - 455), (x + 40, y - 375)], fill=INK)
-    face(d, x, y - 295, mouth, blink)
-
-def chai(d, x, y, mouth, blink, t):
-    d.polygon([(x - 115, y - 310), (x + 115, y - 310), (x + 80, y), (x - 80, y)], fill=CREAM, outline=INK, width=7)
-    d.polygon([(x - 102, y - 250), (x + 102, y - 250), (x + 74, y - 8), (x - 74, y - 8)], fill="#C47A35")
-    for i in (-50, 0, 50):
-        d.line([(x + i + 13 * math.sin(t * 4 + k / 2 + i), y - 325 - k * 9) for k in range(12)], fill=CREAM, width=9)
-    face(d, x, y - 180, mouth, blink)
-
-def background(scene):
-    img = Image.new("RGB", (W, H), BG)
-    d = ImageDraw.Draw(img)
-    for y in range(30, 900, 80):
-        for x in range(30, W, 80):
-            d.ellipse((x, y, x + 10, y + 10), fill="#FFB703")
-    if scene == "office":
-        d.rounded_rectangle((250, 250, 470, 390), 16, fill=INK)
-        d.rectangle((345, 390, 375, 440), fill=INK)
-    elif scene == "class":
-        d.rectangle((140, 240, 580, 430), fill="#1F6F50", outline=INK, width=12)
-    else:
-        d.rectangle((260, 240, 460, 440), fill="#9BE7FF", outline=INK, width=12)
-        d.line((360, 240, 360, 440), fill=INK, width=8)
-    d.rectangle((0, 900, W, H), fill=INK)
-    return img
+@lru_cache(maxsize=3)
+def clip_frames(path):
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-an", "-vf",
+                          f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+                          "-pix_fmt", "rgb24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    size = W * H * 3
+    return [raw[i:i + size] for i in range(0, len(raw), size)]
 
 def render(ep, out):
     audio, segs, boom = soundtrack(ep)
     save_wav("track.wav", (np.clip(audio, -1, 1) * 32767).astype(np.int16).tobytes())
-    base = background(ep.get("scene"))
+    shots = [pick_clip(x[2], x[5]) for x in segs]
     ff = subprocess.Popen(
         ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
          "-i", "-", "-i", "track.wav", "-vf", "scale=1080:1920", "-c:v", "libx264", "-preset", "veryfast",
@@ -197,20 +172,11 @@ def render(ep, out):
     for i in range(len(audio) // step):
         t = i / FPS
         seg = next((s for s in segs if s[0] <= t < s[1]), None)
-        who = seg[2] if seg else None
-        loud = min(1, float(np.sqrt(np.mean(audio[i * step:(i + 1) * step] ** 2))) * 6)
-        img = base.copy()
-        d = ImageDraw.Draw(img)
-        for name, draw, x in (("bittu", bittu, 205), ("chai", chai, 515)):
-            talking = name == who
-            y = 900 - (int(abs(math.sin(t * 9)) * 18) if talking else 0)
-            draw(d, x, y, loud if talking else 0, i % 70 < 4, t)
-        if who:                                               # camera punch-in on the speaker
-            z = 1.3 if seg[4] else 1.12
-            cw, ch = W / z, H / z
-            left = min(max((205 if who == "bittu" else 515) - cw / 2, 0), W - cw)
-            top = min(max(650 - ch / 2, 0), H - ch)
-            img = img.resize((W, H), Image.BILINEAR, box=(left, top, left + cw, top + ch))
+        k = max((n for n, x in enumerate(segs) if x[0] <= t), default=0)   # hold shot in pauses
+        frames = clip_frames(shots[k])
+        img = Image.frombytes("RGB", (W, H), frames[int(max(0, t - segs[k][0]) * FPS) % len(frames)])
+        if seg and seg[4]:                                    # punchline punch-in
+            img = img.resize((W, H), Image.BILINEAR, box=(W * .1, H * .08, W * .9, H * .88))
         if boom <= t < boom + .5:                             # punchline shake
             img = ImageChops.offset(img, random.randint(-14, 14), random.randint(-14, 14))
         d = ImageDraw.Draw(img)
@@ -285,6 +251,8 @@ def save(state):
         json.dump(state, f, ensure_ascii=False, indent=1)
 
 def main():
+    for who in ("bittu", "chai"):
+        pick_clip(who, "talk")                      # stop early if clips are missing
     state = {"queue": [], "history": []}
     if os.path.exists("plan.json"):
         state = json.load(open("plan.json", encoding="utf-8"))
